@@ -1,0 +1,498 @@
+﻿<Window x:Class="InterfaceUtilisateur.InterfaceUtilisateur.Accueil_Admin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:InterfaceUtilisateur.InterfaceUtilisateur"
+        mc:Ignorable="d"
+        Title="Accueil_Admin" Height="450" Width="800">
+    <DockPanel>
+        <Border DockPanel.Dock="Top" >
+            <Grid Background="#F5F5F5" Margin="20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="2*"/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="2*"/>
+                    <RowDefinition Height="2*"/>
+                </Grid.RowDefinitions>
+                <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                    <TextBox Width="160" Height="35" FontSize="16" VerticalContentAlignment="Center" Margin="0,0,10,0" Text="Rechercher ..." />
+                    <Button Content="OK" Width="50" Height="30" Margin="0,0,10,0"  FontWeight="Bold"  Grid.Row="2" Grid.Column="3" FontSize="20"/>
+                </StackPanel>
+
+                <Menu Grid.Column="1" HorizontalAlignment="Right" Background="Transparent">
+                    <MenuItem Header="Accueil" FontSize="20"/>
+                    <MenuItem Header="Catalogue" FontSize="20"/>
+                    <MenuItem Header="Profil" FontSize="20"/>
+                    <MenuItem Header="Mon Compte" FontSize="20"/>
+                    <MenuItem Header="Deconnexion" FontSize="20"/>
+                </Menu>
+                <TextBlock Grid.Row="1" Grid.ColumnSpan="3" Text="Interface - Administration " FontSize="26" FontWeight="Bold" Foreground="#2C3E50" HorizontalAlignment="Center" Margin="10,10,0,16"/>
+            </Grid>
+        </Border>
+        <Grid Background="#F5F5F5" >
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"   />
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+        </Grid>
+        <Grid Background="#F5F5F5" >
+            <TabControl Grid.Row="1">
+                <TabItem Header="Liste Films">
+                    <Grid Margin="10">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Ajouter" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold"/>
+                        </StackPanel>
+                        <DataGrid Grid.Row="1">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Titre" Binding="{Binding [1]}" Width="90"/>
+                                <DataGridTextColumn Header="Annee de Sortie" Binding="{Binding [2]}" Width="100"/>
+                                <DataGridTextColumn Header="Duree" Binding="{Binding [3]}" Width="50"/>
+                                <DataGridTextColumn Header="Prix" Binding="{Binding [4]}" Width="40"/>
+                                <DataGridTextColumn Header="Synopsis" Binding="{Binding [5]}" Width="90"/>
+                                <DataGridTextColumn Header="Disponibilites" Binding="{Binding [6]}" Width="85"/>
+                                <DataGridTextColumn Header="Mots Cles" Binding="{Binding [7]}" Width="150"/>
+
+
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Modifier" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+                                                <Button Content="Supprimer"  Width="80" Height="26" Background="#C13B2E" Foreground="White" FontWeight="Bold"/>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <DataGrid.Items>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>1</sys:String>
+                                    <sys:String>Casa de Papel</sys:String>
+                                    <sys:String>2019</sys:String>
+                                    <sys:String>60 min</sys:String>
+                                    <sys:String>15$</sys:String>
+                                    <sys:String>braquage</sys:String>
+                                    <sys:String>disponible</sys:String>
+                                    <sys:String>vol, braquage</sys:String>
+                                    <sys:String>action</sys:String>
+                                    <sys:String>Francais</sys:String>
+                                    <sys:String>audio</sys:String>
+                                    <sys:String>professeur</sys:String>
+                                    <sys:String>acteur</sys:String>
+                                    <sys:String>3 min</sys:String>
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>2</sys:String>
+                                    <sys:String>Titanic</sys:String>
+                                    <sys:String>2020</sys:String>
+                                    <sys:String>64 min</sys:String>
+                                    <sys:String>10$</sys:String>
+                                    <sys:String>catastrophe maritime</sys:String>
+                                    <sys:String>non</sys:String>
+                                    <sys:String>nauffrage, voyage</sys:String>
+                                    <sys:String>drame</sys:String>
+                                    <sys:String>anglais</sys:String>
+                                    <sys:String>sous_titre</sys:String>
+                                    <sys:String>Papa</sys:String>
+                                    <sys:String>Producteur</sys:String>
+                                    <sys:String>2min</sys:String>
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>3</sys:String>
+                                    <sys:String>Hackers</sys:String>
+                                    <sys:String>2018</sys:String>
+                                    <sys:String>80 min</sys:String>
+                                    <sys:String>23$</sys:String>
+                                    <sys:String>Film sur le piratage</sys:String>
+                                    <sys:String>oui</sys:String>
+                                    <sys:String>informatique, hacker</sys:String>
+                                    <sys:String>comedie</sys:String>
+                                    <sys:String>Francais</sys:String>
+                                    <sys:String>audio</sys:String>
+                                    <sys:String>AliProd</sys:String>
+                                    <sys:String>Maison Production</sys:String>
+                                    <sys:String>3 min</sys:String>
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>4</sys:String>
+                                    <sys:String>Les experts</sys:String>
+                                    <sys:String>2022</sys:String>
+                                    <sys:String>53 min</sys:String>
+                                    <sys:String>16$</sys:String>
+                                    <sys:String>Films sur l'IA</sys:String>
+                                    <sys:String>retire</sys:String>
+                                    <sys:String>informatique, IA</sys:String>
+                                    <sys:String>comedie</sys:String>
+                                    <sys:String>anglais</sys:String>
+                                    <sys:String>audio</sys:String>
+                                    <sys:String>Alioune</sys:String>
+                                    <sys:String>realisateur</sys:String>
+                                    <sys:String>3 min</sys:String>
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>5</sys:String>
+                                    <sys:String>Wargames</sys:String>
+                                    <sys:String>2025</sys:String>
+                                    <sys:String>45 min</sys:String>
+                                    <sys:String>18$</sys:String>
+                                    <sys:String>Film piratage</sys:String>
+                                    <sys:String>prochain</sys:String>
+                                    <sys:String>informatique, cybersecurite</sys:String>
+                                    <sys:String>action</sys:String>
+                                    <sys:String>Francais</sys:String>
+                                    <sys:String>audio</sys:String>
+                                    <sys:String>Boye</sys:String>
+                                    <sys:String>acteur</sys:String>
+                                    <sys:String>1min</sys:String>
+                                </x:Array>
+
+                            </DataGrid.Items>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Liste Utilisateur">
+                    <Grid Background="#F5F5F5" Margin="10">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Ajouter" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold"/>
+                        </StackPanel>
+                        <DataGrid Grid.Row="1">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Prenom" Binding="{Binding [1]}" Width="90"/>
+                                <DataGridTextColumn Header="Nom" Binding="{Binding [2]}" Width="100"/>
+                                <DataGridTextColumn Header="Adresse" Binding="{Binding [3]}" Width="100"/>
+                                <DataGridTextColumn Header="Telephone" Binding="{Binding [4]}" Width="100"/>
+                                <DataGridTextColumn Header="Langue Preferee" Binding="{Binding [5]}" Width="100"/>
+                                <DataGridTextColumn Header="AccepterNotification" Binding="{Binding [6]}" Width="100"/>
+
+
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Modifier" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+                                                <Button Content="Supprimer"  Width="80" Height="26" Background="#C13B2E" Foreground="White" FontWeight="Bold"/>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <DataGrid.Items>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>1</sys:String>
+                                    <sys:String>Papa</sys:String>
+                                    <sys:String>Boye</sys:String>
+                                    <sys:String>Rimouski</sys:String>
+                                    <sys:String>(819) 450 1002</sys:String>
+                                    <sys:String>Francais</sys:String>
+                                    <sys:String>Oui</sys:String>
+
+                                    <sys:String>2025/10/10</sys:String>
+                                    <sys:String>2025/10/11</sys:String>
+                                    <sys:String>30 $</sys:String>
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>2</sys:String>
+                                    <sys:String>Alioune</sys:String>
+                                    <sys:String>Diagne</sys:String>
+                                    <sys:String>Levis</sys:String>
+                                    <sys:String>(415) 435 2987</sys:String>
+                                    <sys:String>Espagnol</sys:String>
+                                    <sys:String>Non</sys:String>
+                                    <sys:String>2025/10/11</sys:String>
+                                    <sys:String>2025/10/12</sys:String>
+                                    <sys:String>30 $</sys:String>
+                                </x:Array>
+
+                            </DataGrid.Items>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Donnees Financieres">
+                    <Grid Margin="10" Background="#F5F5F5">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <Border Grid.Row="0" Background="White" CornerRadius="8" Padding="14" Margin="0,0,0,1">
+
+                            <StackPanel Orientation="Horizontal" VerticalAlignment="Center">
+                                <TextBlock Text="Revenu Total Genere : " FontSize="18" FontWeight="SemiBold" Margin="0,0,8,0"/>
+                                <TextBlock x:Name="txtSolde" Text="3450,00 $" FontSize="22" FontWeight="Bold" Foreground="#2C3E50"/>
+                            </StackPanel>
+                        </Border>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Imprimer" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold" />
+                        </StackPanel>
+                        <DataGrid Grid.Row="2">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Date" Binding="{Binding [1]}" Width="160"/>
+                                <DataGridTextColumn Header="Prix" Binding="{Binding [2]}" Width="100"/>
+                                <DataGridTextColumn Header="MontantTaxe" Binding="{Binding [3]}" Width="120"/>
+                                <DataGridTextColumn Header="Type Transaction" Binding="{Binding [4]}" Width="120"/>
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Consulter" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                <sys:String>1</sys:String>
+                                <sys:String>2025/10/10</sys:String>
+                                <sys:String>30 $</sys:String>
+                                <sys:String>1.3</sys:String>
+                                <sys:String>Abonnement</sys:String>
+                            </x:Array>
+                            <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                <sys:String>2</sys:String>
+                                <sys:String>2025/01/11</sys:String>
+                                <sys:String>30 $</sys:String>
+                                <sys:String>1.3</sys:String>
+                                <sys:String>Abonnement</sys:String>
+                            </x:Array>
+                            <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                <sys:String>3</sys:String>
+                                <sys:String>2024/11/10</sys:String>
+                                <sys:String>60 $</sys:String>
+                                <sys:String>0.0</sys:String>
+                                <sys:String>Approvisionnement</sys:String>
+                            </x:Array>
+
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Plans Abonnements">
+                    <Grid Margin="10" Background="#F5F5F5">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Imprimer" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold"/>
+                        </StackPanel>
+                        <DataGrid Grid.Row="1">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Nom" Binding="{Binding [1]}" Width="90"/>
+                                <DataGridTextColumn Header="Prix Mensuel" Binding="{Binding [2]}" Width="100"/>
+                                <DataGridTextColumn Header="Limite Appareils" Binding="{Binding [3]}" Width="100"/>
+
+
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Consulter" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <DataGrid.Items>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>1</sys:String>
+                                    <sys:String>Boye</sys:String>
+                                    <sys:String>30$</sys:String>
+                                    <sys:String>3</sys:String>
+                                    <sys:String>2025/10/10</sys:String>
+                                    <sys:String>2025/10/11</sys:String>
+                                    <sys:String>Boye</sys:String>
+                                    <sys:String>Rimouski</sys:String>
+                                    <sys:String>(819) 450 1002</sys:String>
+                                    <sys:String>Francais</sys:String>
+
+                                    <sys:String>30 $</sys:String>
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>2</sys:String>
+                                    <sys:String>Alioune</sys:String>
+                                    <sys:String>40$</sys:String>
+                                    <sys:String>2</sys:String>
+                                    <sys:String>(415) 435 2987</sys:String>
+                                    <sys:String>Espagnol</sys:String>
+                                    <sys:String>2025/10/11</sys:String>
+                                    <sys:String>2025/10/12</sys:String>
+                                    <sys:String>30 $</sys:String>
+                                </x:Array>
+
+                            </DataGrid.Items>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+
+
+
+                <TabItem Header="Statistiques de Visionnements">
+                    <Grid Margin="10" Background="#F5F5F5">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Imprimer" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold" />
+                        </StackPanel>
+                        <DataGrid Grid.Row="2">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Mode D'acces" Binding="{Binding [1]}" Width="160"/>
+                                <DataGridTextColumn Header="Date" Binding="{Binding [2]}"  Width="160"/>
+                                <DataGridTextColumn Header="Prix" Binding="{Binding [3]}" Width="100"/>
+                                <DataGridTextColumn Header="MontantTaxe" Binding="{Binding [4]}" Width="120"/>
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Consulter" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                <sys:String>1</sys:String>
+                                <sys:String>Abonnement</sys:String>
+                                <sys:String>2025/10/10</sys:String>
+                                <sys:String>30$</sys:String>
+                                <sys:String>1.8</sys:String>
+                            </x:Array>
+                            <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                <sys:String>2</sys:String>
+                                <sys:String>A l'unite</sys:String>
+                                <sys:String>2025/09/14</sys:String>
+                                <sys:String>10$</sys:String>
+                                <sys:String>1.3</sys:String>
+                            </x:Array>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Les Categories">
+                    <Grid Margin="10" Background="#F5F5F5">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Ajouter" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold"/>
+                        </StackPanel>
+                        <DataGrid Grid.Row="1">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Nom" Binding="{Binding [1]}" Width="90"/>
+
+
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Modifier" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+                                                <Button Content="Supprimer"  Width="80" Height="26" Background="#C13B2E" Foreground="White" FontWeight="Bold"/>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <DataGrid.Items>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>1</sys:String>
+                                    <sys:String>Drame</sys:String>
+
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>2</sys:String>
+                                    <sys:String>Comedie</sys:String>
+
+
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>3</sys:String>
+                                    <sys:String>Action</sys:String>
+
+
+                                </x:Array>
+
+                            </DataGrid.Items>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+                <TabItem Header="Langues de piste">
+                    <Grid Margin="10" Background="#F5F5F5">
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+                        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                            <Button Content="Ajouter" Width="140" Height="32" Margin="0,0,10,0" Background="#2E86C1" Foreground="White" FontWeight="Bold"/>
+                        </StackPanel>
+                        <DataGrid Grid.Row="1">
+                            <DataGrid.Columns>
+                                <DataGridTextColumn Header="N°" Binding="{Binding [0]}" Width="40"/>
+                                <DataGridTextColumn Header="Nom" Binding="{Binding [1]}" Width="90"/>
+
+
+                                <DataGridTemplateColumn Header="Actions" Width="180" IsReadOnly="True" CanUserSort="False" >
+                                    <DataGridTemplateColumn.CellTemplate>
+                                        <DataTemplate>
+                                            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="2" >
+                                                <Button Content="Modifier" Width="80" Height="26" Background="#2E86C1" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"/>
+                                                <Button Content="Supprimer"  Width="80" Height="26" Background="#C13B2E" Foreground="White" FontWeight="Bold"/>
+                                            </StackPanel>
+                                        </DataTemplate>
+                                    </DataGridTemplateColumn.CellTemplate>
+                                </DataGridTemplateColumn>
+                            </DataGrid.Columns>
+                            <DataGrid.Items>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>1</sys:String>
+                                    <sys:String>Audio</sys:String>
+
+                                </x:Array>
+                                <x:Array Type="sys:String"  xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"  xmlns:sys="clr-namespace:System;assembly=mscorlib">
+                                    <sys:String>2</sys:String>
+                                    <sys:String>Sous-Titre</sys:String>
+                                </x:Array>
+
+
+                            </DataGrid.Items>
+                        </DataGrid>
+                    </Grid>
+                </TabItem>
+            </TabControl>
+        </Grid>
+
+
+    </DockPanel>
+</Window>

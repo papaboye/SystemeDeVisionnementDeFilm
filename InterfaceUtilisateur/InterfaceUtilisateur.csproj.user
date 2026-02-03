@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="InterfaceUtilisateur\Accueil.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\Accueil_Admin.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\AjoutFilm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\Connexion.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\EnleverFilm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\FormulaireDemandeRemboursement.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\FormulairePlanAbonnement.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\Inscription.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\ModifierFilm.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\PageAdministration.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\PageMembre.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="InterfaceUtilisateur\Visionner.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

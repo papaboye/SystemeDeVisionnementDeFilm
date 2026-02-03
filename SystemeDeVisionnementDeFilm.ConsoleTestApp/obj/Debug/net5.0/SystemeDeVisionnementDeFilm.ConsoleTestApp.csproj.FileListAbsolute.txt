@@ -1,0 +1,15 @@
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.exe
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.deps.json
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.runtimeconfig.json
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.runtimeconfig.dev.json
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.AssemblyInfo.cs
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\refint\SystemeDeVisionnementDeFilm.ConsoleTestApp.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.ConsoleTestApp.genruntimeconfig.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.ConsoleTestApp\obj\Debug\net5.0\ref\SystemeDeVisionnementDeFilm.ConsoleTestApp.dll

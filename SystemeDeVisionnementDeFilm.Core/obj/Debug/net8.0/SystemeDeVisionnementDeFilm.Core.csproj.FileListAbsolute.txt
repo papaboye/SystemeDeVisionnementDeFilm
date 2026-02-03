@@ -1,0 +1,17 @@
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\bin\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.deps.json
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\bin\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.runtimeconfig.json
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\bin\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\bin\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\bin\Debug\net8.0\SystemeDeVisionnementDeFilm.SharedKernel.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\bin\Debug\net8.0\SystemeDeVisionnementDeFilm.SharedKernel.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.csproj.AssemblyReference.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.AssemblyInfo.cs
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeD.D8390CB9.Up2Date
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\refint\SystemeDeVisionnementDeFilm.Core.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\SystemeDeVisionnementDeFilm.Core.genruntimeconfig.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.Core\obj\Debug\net8.0\ref\SystemeDeVisionnementDeFilm.Core.dll

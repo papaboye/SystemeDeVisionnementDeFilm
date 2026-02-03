@@ -1,0 +1,11 @@
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.deps.json
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\bin\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.AssemblyInfo.cs
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\refint\SystemeDeVisionnementDeFilm.SharedKernel.dll
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\SystemeDeVisionnementDeFilm.SharedKernel.pdb
+C:\Users\HP\source\repos\SystemeDeVisionnementDeFilm\SystemeDeVisionnementDeFilm.SharedKernel\obj\Debug\net5.0\ref\SystemeDeVisionnementDeFilm.SharedKernel.dll

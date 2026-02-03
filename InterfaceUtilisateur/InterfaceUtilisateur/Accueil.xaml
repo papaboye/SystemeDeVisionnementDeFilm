@@ -1,0 +1,81 @@
+﻿<Window x:Class="InterfaceUtilisateur.InterfaceUtilisateur.Accueil"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Accueil" Height="450" Width="800">
+    <DockPanel Background="#F5F5F5">
+        
+        <Border DockPanel.Dock="Top" Background="White" Padding="12">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="2*" />
+                    <ColumnDefinition Width="2*" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Grid.Column="0" Orientation="Horizontal" VerticalAlignment="Center">
+                    <Image Source="/image/clap.png" Width="48" Height="32" Margin="0,0,10,0"/>
+                    <TextBox Width="200" Height="35" FontSize="16" VerticalContentAlignment="Center" Margin="0,0,10,0" Text="Rechercher un film ..." />
+                    <Button Content="OK" Width="50" Height="30" Margin="0,0,10,0"  FontWeight="Bold"  Grid.Row="2" Grid.Column="3" FontSize="20"/>
+
+
+                </StackPanel>
+                <Menu Grid.Column="1" HorizontalAlignment="Right" Background="Transparent">
+                    <MenuItem Header="Accueil"     FontSize="16" Click="Accueil_Loaded"/>
+                    <MenuItem Header="Catalogue"   FontSize="16"/>
+                    <MenuItem Header="S'inscrire"  FontSize="16" Click="MenuInscrire_Click"/>
+                    <MenuItem Header="Se connecter" FontSize="16" Click="MenuConnexion_Click"/>
+                </Menu>
+            </Grid>
+        </Border>
+        <Grid Margin="20">
+          
+
+            <ListView x:Name="FilmsList" Grid.Row="1" BorderThickness="0"
+                      HorizontalAlignment="Stretch"
+                      ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                      ScrollViewer.VerticalScrollBarVisibility="Auto"
+                      ScrollViewer.CanContentScroll="True">
+               
+                <ListView.ItemContainerStyle>
+                    <Style TargetType="ListViewItem">
+                        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                    </Style>
+                </ListView.ItemContainerStyle>
+
+                <ListView.ItemTemplate>
+                    <DataTemplate>
+                        <Grid Margin="0,10,0,10">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="2*" />
+                                <ColumnDefinition Width="2*" />
+                                <ColumnDefinition Width="*" />
+                            </Grid.ColumnDefinitions>
+
+                            
+                            <TextBlock Grid.Column="0" FontSize="14" TextWrapping="Wrap"
+                                       Margin="0,0,12,0" Text="{Binding synopsis}"/>
+
+                            
+                            <TextBlock Grid.Column="1" FontSize="14" TextWrapping="Wrap">
+                                <Run Text="Titre : "/><Bold><Run Text="{Binding titre}"/></Bold><LineBreak/>
+                                <Run Text="Année de sortie : "/><Run Text="{Binding anneeSortie}"/><LineBreak/>
+                                <Run Text="Prix : "/><Run Text="{Binding prixm}"/><Run Text=" $"/><LineBreak/>
+                                <Run Text="Durée : "/><Run Text="{Binding duree}"/><Run Text=" min"/><LineBreak/>
+                            </TextBlock>
+
+                            <!-- Action -->
+                            <StackPanel Grid.Column="2" Orientation="Horizontal"
+                                        HorizontalAlignment="Center" VerticalAlignment="Center">
+                                <Button Content="Visionner" Width="120" Height="32"
+                                        Background="#2E86C1" Foreground="White"
+                                        FontWeight="Bold" Tag="{Binding Id}" Click="Visionner_Click"/>
+                            </StackPanel>
+
+                            <Border Grid.ColumnSpan="3" Height="1" Background="#EEEEEE"
+                                    VerticalAlignment="Bottom" Margin="0,10,0,0"/>
+                        </Grid>
+                    </DataTemplate>
+                </ListView.ItemTemplate>
+            </ListView>
+
+        </Grid>
+    </DockPanel>
+</Window>

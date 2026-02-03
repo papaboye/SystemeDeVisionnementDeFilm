@@ -1,0 +1,2122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\categorierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\categorierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\pageadministration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\pageadministration.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\modifierfilm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\modifierfilm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\inscription.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\inscription.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\formulaireplanabonnement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\formulaireplanabonnement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\formulairedemanderemboursement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\formulairedemanderemboursement.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\enleverfilm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\enleverfilm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\connexion.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\connexion.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\ajoutfilm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\ajoutfilm.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\accueil_admin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\accueil_admin.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\accueil.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\accueil.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\services\\sessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\services\\membreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\services\\membreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\services\\catalogueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\services\\catalogueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\services\\administrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\services\\administrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\imembreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\imembreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\visionner.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\visionner.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\formulaireplanabonnement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\formulaireplanabonnement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\formulairedemanderemboursement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\formulairedemanderemboursement.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\accueil.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\accueil.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\IgnoreMemberAttribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\ajoutfilm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\ajoutfilm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\film.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.FilmPersonne.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\filmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\filmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\modifierfilm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\modifierfilm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\pageadministration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\pageadministration.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\ignorememberattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\ignorememberattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\membre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\membre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\administrateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\administrateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\isessionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilmcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilmcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\iadministrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\iadministrationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\icatalogueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\icatalogueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\itransactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\connexion.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\connexion.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\utilisateurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\utilisateurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6191221E-F2BF-4E8F-9074-1F6425F4CF00}|SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.consoletestapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6191221E-F2BF-4E8F-9074-1F6425F4CF00}|SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj|solutionrelative:systemedevisionnementdefilm.consoletestapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\sessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Utilisateurs.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\compterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\compterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\txvisionnementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\txvisionnementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\isessionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\inscription.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\inscription.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Personnes.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Comptes.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.CategorieFilm.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.BandeAnnonce.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.AbonnementPlans.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TP2DB/True/SqlTable/dbo.Devis.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\filmparcategorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\filmparcategorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\icompterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\icompterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\iutilisateurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\iutilisateurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\ifilmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\ifilmrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\enleverfilm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\enleverfilm.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\pagemembre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\pagemembre.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\accueil_admin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\accueil_admin.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\compte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\compte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\paiementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\paiementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\transactionparmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\transactionparmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\filmparmotscles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\filmparmotscles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Films.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\filmpartitre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\filmpartitre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\efrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\efrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\interfaces\\iasyncrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\interfaces\\iasyncrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilmcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilmcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\icategorierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\icategorierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\rechercherfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\rechercherfilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Categories.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6191221E-F2BF-4E8F-9074-1F6425F4CF00}|SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.consoletestapp\\systemedevisionnementdefilm.consoletestapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6191221E-F2BF-4E8F-9074-1F6425F4CF00}|SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj|solutionrelative:systemedevisionnementdefilm.consoletestapp\\systemedevisionnementdefilm.consoletestapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\interfaces\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\preferenceparmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\preferenceparmembre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\txvisionnement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\txvisionnement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\abonnement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\abonnement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\session.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\paiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\paiement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\abonnementplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\abonnementplan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060739_AjouterTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060739_AjouterTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060715_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060715_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060507_Ajoutables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060507_Ajoutables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060101_AjouterTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060101_AjouterTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055942_AjouterTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055942_AjouterTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055643_Creation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055643_Creation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\approvisionnement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\approvisionnement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211054935_ajouttables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211054935_ajouttables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\filmcreditfilmpersonnes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\filmcreditfilmpersonnes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251210220930_ajout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251210220930_ajout.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\visiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\visiteur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\categorie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\personne.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\languepiste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\languepiste.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\predicatebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\predicatebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\itxvisionnementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\itxvisionnementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\datastream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\datastream.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\cartecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\cartecredit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\bandeannonce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\bandeannonce.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\obj\\Debug\\net8.0-windows\\App.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:InterfaceUtilisateur\\obj\\Debug\\net8.0-windows\\App.g.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\interfaceutilisateur\\interfaceutilisateur\\visionner.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{CCAC7EC2-6ADF-43F5-8309-A735FAB6062E}|InterfaceUtilisateur\\InterfaceUtilisateur.csproj|solutionrelative:interfaceutilisateur\\interfaceutilisateur\\visionner.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\ipaiementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\ipaiementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\interfaces\\ipersonnerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\interfaces\\ipersonnerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\specificationevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\specificationevaluator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\interfaces\\ispecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\interfaces\\ispecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\specifications\\basespecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\specifications\\basespecification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\entities\\remboursement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\entities\\remboursement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\systemedevisionnementdefilm.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\systemedevisionnementdefilm.core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\interfaces\\iaggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\interfaces\\iaggregateroot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.sharedkernel\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9C4E7156-DD47-F82A-1A58-0E11DD696F97}|SystemeDeVisionnementDeFilm.SharedKernel\\SystemeDeVisionnementDeFilm.SharedKernel.csproj|solutionrelative:systemedevisionnementdefilm.sharedkernel\\valueobject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\obj\\project.assets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:SystemeDeVisionnementDeFilm.SharedKernel\\obj\\project.assets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilm.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilm.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\repositories\\personnerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\repositories\\personnerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6191221E-F2BF-4E8F-9074-1F6425F4CF00}|SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.consoletestapp\\systemedevisionnementdefilm.consoletestapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{6191221E-F2BF-4E8F-9074-1F6425F4CF00}|SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj|solutionrelative:systemedevisionnementdefilm.consoletestapp\\systemedevisionnementdefilm.consoletestapp.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.core\\systemedevisionnementdefilm.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{95805645-D23A-4CB4-A1D6-3914BB6155FD}|SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj|solutionrelative:systemedevisionnementdefilm.core\\systemedevisionnementdefilm.core.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilm.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\systemedevisionnementdefilm.infrastructure.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\ValueObject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\BaseEntity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\migrations\\20251213015844_systemdevisionnementdefilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\migrations\\20251213015844_systemdevisionnementdefilm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\migrations\\20251215014450_renommagetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\migrations\\20251215014450_renommagetables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\migrations\\20251215013129_ajouttablesrestantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\migrations\\20251215013129_ajouttablesrestantes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|c:\\users\\hp\\source\\repos\\systemedevisionnementdefilm\\systemedevisionnementdefilm.infrastructure\\migrations\\20251216034105_ajoutscolonnes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F2123BFB-1062-49F7-878D-D96BDCF50FDE}|SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj|solutionrelative:systemedevisionnementdefilm.infrastructure\\migrations\\20251216034105_ajoutscolonnes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 202,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 97,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormulairePlanAbonnement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T16:37:41.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FormulaireDemandeRemboursement.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:19:48.769Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EnleverFilm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:19:19.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Accueil_Admin.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:18:35.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Visionner.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T04:09:35.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 132,
+              "Title": "20251216034105_Ajoutscolonnes.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251216034105_Ajoutscolonnes.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251216034105_Ajoutscolonnes.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251216034105_Ajoutscolonnes.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251216034105_Ajoutscolonnes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T03:41:06.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "dbo.FilmPersonne.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.FilmPersonne.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.FilmPersonne.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-16T03:22:39.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ModifierFilm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwD0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T02:47:59.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "TxVisionnementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TxVisionnementRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TxVisionnementRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TxVisionnementRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TxVisionnementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T20:19:40.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "dbo.Personnes.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Personnes.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Personnes.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:51:35.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "dbo.Utilisateurs.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Utilisateurs.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Utilisateurs.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:14:36.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "dbo.Comptes.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Comptes.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Comptes.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:13:52.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "dbo.CategorieFilm.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.CategorieFilm.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.CategorieFilm.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:13:08.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "dbo.BandeAnnonce.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.BandeAnnonce.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.BandeAnnonce.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:13:03.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "dbo.AbonnementPlans.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.AbonnementPlans.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.AbonnementPlans.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:12:23.9Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "dbo.Devis.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TP2DB/True/SqlTable/dbo.Devis.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/TP2DB/True/SqlTable/dbo.Devis.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-15T19:09:29.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\AssemblyInfo.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:27:31.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "XamlReader.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs",
+              "ToolTip": "C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs [Read Only]",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\aad6be2495d0a786b94b3514a5b6903407fe2d6a75ad7e505df6a9d895927867\\XamlReader.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALUBAAACAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T18:08:04.461Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FormulaireDemandeRemboursement.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulaireDemandeRemboursement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T17:41:36.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormulairePlanAbonnement.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\FormulairePlanAbonnement.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-15T17:36:31.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 130,
+              "Title": "20251215014450_RenommageTables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215014450_RenommageTables.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215014450_RenommageTables.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215014450_RenommageTables.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215014450_RenommageTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:44:50.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 131,
+              "Title": "20251215013129_AjouttablesRestantes.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215013129_AjouttablesRestantes.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215013129_AjouttablesRestantes.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215013129_AjouttablesRestantes.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251215013129_AjouttablesRestantes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T01:31:29.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "EnleverFilm.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\EnleverFilm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-14T20:59:28.717Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ModifierFilm.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\ModifierFilm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-14T20:58:43.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PageAdministration.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwEcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:53:37.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Connexion.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwC4AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T20:50:26.002Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PageAdministration.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\PageAdministration.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-14T20:42:10.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Inscription.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:49:33.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\HP\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "RelativeToolTip": "..\\..\\..\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAjwCcAAAAEAAAAAQAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T19:16:13.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Accueil.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T10:32:46.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AjoutFilm.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T10:21:43.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "FilmParTitre.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParTitre.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParTitre.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParTitre.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParTitre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T06:52:03.049Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "dbo.Films.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Films.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Films.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-14T02:06:12.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "dbo.Categories.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Categories.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/SystemeDeVisionnementDeFilmDB/True/SqlTable/dbo.Categories.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-14T01:38:29.087Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 129,
+              "Title": "20251213015844_SystemDeVisionnementDeFilm.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251213015844_SystemDeVisionnementDeFilm.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251213015844_SystemDeVisionnementDeFilm.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251213015844_SystemDeVisionnementDeFilm.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251213015844_SystemDeVisionnementDeFilm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T01:58:44.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "20251211060739_AjouterTables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060739_AjouterTables.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060739_AjouterTables.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060739_AjouterTables.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060739_AjouterTables.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:07:39.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "20251211060715_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060715_InitialCreate.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060715_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060715_InitialCreate.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060715_InitialCreate.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:07:15.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "20251211060507_Ajoutables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060507_Ajoutables.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060507_Ajoutables.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060507_Ajoutables.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060507_Ajoutables.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:05:07.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "20251211060101_AjouterTable.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060101_AjouterTable.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060101_AjouterTable.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060101_AjouterTable.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211060101_AjouterTable.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:01:01.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "20251211055942_AjouterTables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055942_AjouterTables.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055942_AjouterTables.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055942_AjouterTables.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055942_AjouterTables.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:59:42.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "20251211055643_Creation.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055643_Creation.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055643_Creation.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055643_Creation.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211055643_Creation.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:56:44.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "20251211054935_ajouttables.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211054935_ajouttables.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211054935_ajouttables.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211054935_ajouttables.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251211054935_ajouttables.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:49:35.317Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "FilmCreditFilmPersonnes.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\FilmCreditFilmPersonnes.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\FilmCreditFilmPersonnes.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\FilmCreditFilmPersonnes.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\FilmCreditFilmPersonnes.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T01:00:06.253Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "20251210220930_ajout.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251210220930_ajout.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251210220930_ajout.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251210220930_ajout.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Migrations\\20251210220930_ajout.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T22:09:30.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IMembreService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IMembreService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IMembreService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IMembreService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IMembreService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAMwBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:26:29.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MembreService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\MembreService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Services\\MembreService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\MembreService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Services\\MembreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T20:25:42.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "RechercherFilm.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\RechercherFilm.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\RechercherFilm.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\RechercherFilm.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\RechercherFilm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T08:10:53.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "PredicateBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\PredicateBuilder.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\PredicateBuilder.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\PredicateBuilder.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\PredicateBuilder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T18:27:26.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 105,
+              "Title": "ITxVisionnementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITxVisionnementRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITxVisionnementRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITxVisionnementRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITxVisionnementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T17:04:04.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ISessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:59:47.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "SessionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\SessionRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\SessionRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\SessionRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\SessionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:59:07.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ISessionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ISessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:24:44.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "SessionService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\SessionService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Services\\SessionService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\SessionService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Services\\SessionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T16:23:28.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 106,
+              "Title": "DataStream.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\DataStream.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\DataStream.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\DataStream.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\DataStream.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T15:01:12.577Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IAdministrationService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IAdministrationService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IAdministrationService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IAdministrationService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IAdministrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBcAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:22:21.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ICatalogueService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICatalogueService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICatalogueService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICatalogueService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICatalogueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T05:20:48.622Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\App.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\App.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\App.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:48:21.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\App.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\App.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\App.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAYwCoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:44:51.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 109,
+              "Title": "App.g.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\obj\\Debug\\net8.0-windows\\App.g.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\obj\\Debug\\net8.0-windows\\App.g.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\obj\\Debug\\net8.0-windows\\App.g.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\obj\\Debug\\net8.0-windows\\App.g.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAApwEAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T04:36:01.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 110,
+              "Title": "Visionner.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Visionner.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:25:11.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "PageMembre.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\PageMembre.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\PageMembre.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\PageMembre.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\PageMembre.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:20:59.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AjoutFilm.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\AjoutFilm.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:18:26.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Accueil_Admin.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil_Admin.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:15:47.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Connexion.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Connexion.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:10:22.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Inscription.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Inscription.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:08:33.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Accueil.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur\\Accueil.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T04:02:48.292Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "InterfaceUtilisateur.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur.csproj",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\InterfaceUtilisateur.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\InterfaceUtilisateur.csproj",
+              "RelativeToolTip": "InterfaceUtilisateur\\InterfaceUtilisateur.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T03:46:57.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\MainWindow.xaml",
+              "RelativeToolTip": "InterfaceUtilisateur\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-04T03:42:52.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "InterfaceUtilisateur\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\InterfaceUtilisateur\\MainWindow.xaml.cs",
+              "RelativeToolTip": "InterfaceUtilisateur\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:42:50.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AdministrationService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\AdministrationService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Services\\AdministrationService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\AdministrationService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Services\\AdministrationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:30:25.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CatalogueService.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\CatalogueService.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Services\\CatalogueService.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Services\\CatalogueService.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Services\\CatalogueService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T03:28:58.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "TransactionParMembre.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\TransactionParMembre.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\TransactionParMembre.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\TransactionParMembre.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\TransactionParMembre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:56:49.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "PreferenceParMembre.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\PreferenceParMembre.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\PreferenceParMembre.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\PreferenceParMembre.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\PreferenceParMembre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:53:32.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "FilmParMotsCles.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParMotsCles.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParMotsCles.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParMotsCles.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParMotsCles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:51:28.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "FilmParCategorie.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParCategorie.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParCategorie.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParCategorie.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\FilmParCategorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T00:48:51.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 115,
+              "Title": "BaseSpecification.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\BaseSpecification.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Specifications\\BaseSpecification.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Specifications\\BaseSpecification.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Specifications\\BaseSpecification.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAApwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T01:14:00.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 120,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\ValueObject.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\ValueObject.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\ValueObject.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\ValueObject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:50:16.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "IgnoreMemberAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\IgnoreMemberAttribute.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\IgnoreMemberAttribute.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\IgnoreMemberAttribute.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\IgnoreMemberAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:50:03.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 118,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\BaseEntity.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:49:44.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 113,
+              "Title": "SpecificationEvaluator.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SpecificationEvaluator.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\SpecificationEvaluator.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SpecificationEvaluator.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\SpecificationEvaluator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:38:04.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAEVAAAAAAAAAAAUwBEVAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-12-01T19:32:27.558Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 121,
+              "Title": "project.assets.json",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\obj\\project.assets.json",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\obj\\project.assets.json",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\obj\\project.assets.json",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\obj\\project.assets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-01T19:16:10.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 114,
+              "Title": "ISpecification.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\ISpecification.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\ISpecification.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\ISpecification.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\ISpecification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:15:50.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:15:26.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "IAsyncRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAsyncRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAsyncRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAsyncRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAsyncRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:15:08.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 119,
+              "Title": "IAggregateRoot.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAggregateRoot.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAggregateRoot.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAggregateRoot.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.SharedKernel\\Interfaces\\IAggregateRoot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:14:49.845Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 127,
+              "Title": "ValueObject.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\ValueObject.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\ValueObject.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\ValueObject.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\ValueObject.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T19:02:11.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Categorie.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Categorie.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Categorie.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Categorie.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Categorie.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAvwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:14:24.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "UtilisateurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\UtilisateurRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\UtilisateurRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\UtilisateurRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\UtilisateurRepository.cs",
+              "ViewState": "AgIAAAcAAABAJGXg6dYtwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T05:04:12.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IUtilisateurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IUtilisateurRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IUtilisateurRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IUtilisateurRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IUtilisateurRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T05:03:12.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 112,
+              "Title": "IPersonneRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPersonneRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPersonneRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPersonneRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPersonneRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T04:53:28.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "PaiementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PaiementRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PaiementRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PaiementRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PaiementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T04:52:02.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "ICategorieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICategorieRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICategorieRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICategorieRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICategorieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T04:51:23.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 123,
+              "Title": "PersonneRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PersonneRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PersonneRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PersonneRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\PersonneRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T04:44:29.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 107,
+              "Title": "CarteCredit.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\CarteCredit.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\CarteCredit.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\CarteCredit.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\CarteCredit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T04:42:11.307Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategorieRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CategorieRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CategorieRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CategorieRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CategorieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T00:57:56.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ICompteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICompteRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICompteRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICompteRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ICompteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T23:22:56.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CompteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CompteRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CompteRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CompteRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\CompteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T23:18:41.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T23:17:41.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FilmRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\FilmRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\FilmRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\FilmRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\FilmRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAgwDwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T23:17:08.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ITransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITransactionRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITransactionRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITransactionRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\ITransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:27:38.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 111,
+              "Title": "IPaiementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPaiementRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPaiementRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPaiementRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IPaiementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:27:11.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IFilmRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IFilmRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IFilmRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Interfaces\\IFilmRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Interfaces\\IFilmRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T22:25:59.336Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "EfRepository.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\EfRepository.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\EfRepository.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\EfRepository.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\Repositories\\EfRepository.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAA8wDQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T21:54:12.006Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T20:13:02.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 124,
+              "Title": "SystemeDeVisionnementDeFilm.ConsoleTestApp",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.ConsoleTestApp\\SystemeDeVisionnementDeFilm.ConsoleTestApp.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T19:41:09.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 125,
+              "Title": "SystemeDeVisionnementDeFilm.Core",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T19:40:50.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IgnoreMemberAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\IgnoreMemberAttribute.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\IgnoreMemberAttribute.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\IgnoreMemberAttribute.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\IgnoreMemberAttribute.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:12:59.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 128,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\HP\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\BaseEntity.cs",
+              "RelativeToolTip": "..\\..\\..\\Downloads\\Code de d\u00E9part Clean Architecture\\Code de d\u00E9part Clean Architecture\\Syst\u00E8meGestionStationService.SharedKernel\\BaseEntity.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T09:12:09.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 126,
+              "Title": "SystemeDeVisionnementDeFilm.Infrastructure",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T08:34:54.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "SystemeDeVisionnementDeFilmContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContextFactory.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContextFactory.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContextFactory.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:19:34.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "SystemeDeVisionnementDeFilmContext.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContext.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContext.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContext.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilmContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAkwCUAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:17:56.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 122,
+              "Title": "SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Infrastructure\\SystemeDeVisionnementDeFilm.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T08:14:20.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "enums.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\enums.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\enums.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\enums.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\enums.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T08:00:32.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Membre.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Membre.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Membre.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Membre.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Membre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:51:45.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "TxVisionnement.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\TxVisionnement.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\TxVisionnement.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\TxVisionnement.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\TxVisionnement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:26:34.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Film.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Film.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Film.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Film.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Film.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAADwvyIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:26:00.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "AbonnementPlan.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\AbonnementPlan.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\AbonnementPlan.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\AbonnementPlan.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\AbonnementPlan.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:16:25.695Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 108,
+              "Title": "BandeAnnonce.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\BandeAnnonce.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\BandeAnnonce.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\BandeAnnonce.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\BandeAnnonce.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:16:08.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "LanguePiste.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\LanguePiste.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\LanguePiste.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\LanguePiste.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\LanguePiste.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:15:50.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Personne.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Personne.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Personne.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Personne.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Personne.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:15:35.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Paiement.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Paiement.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Paiement.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Paiement.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Paiement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:15:17.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "Abonnement.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Abonnement.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Abonnement.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Abonnement.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Abonnement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:15:04.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 116,
+              "Title": "Remboursement.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Remboursement.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Remboursement.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Remboursement.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Remboursement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:14:50.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Approvisionnement.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Approvisionnement.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Approvisionnement.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Approvisionnement.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Approvisionnement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:14:35.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Transaction.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Transaction.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Transaction.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Transaction.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAADEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:14:18.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Utilisateur.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:14:01.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Administrateur.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Administrateur.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Administrateur.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Administrateur.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Administrateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:13:48.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "Visiteur.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Visiteur.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Visiteur.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Visiteur.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Visiteur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:13:31.607Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "Compte.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Compte.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Compte.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Compte.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Compte.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:12:26.182Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Session.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Session.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\Entities\\Session.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\Entities\\Session.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\Entities\\Session.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAcwBUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:11:56.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 117,
+              "Title": "SystemeDeVisionnementDeFilm.Core.csproj",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.Core\\SystemeDeVisionnementDeFilm.Core.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-30T07:09:09.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.ConsoleTestApp\\Program.cs",
+              "RelativeDocumentMoniker": "SystemeDeVisionnementDeFilm.ConsoleTestApp\\Program.cs",
+              "ToolTip": "C:\\Users\\HP\\source\\repos\\SystemeDeVisionnementDeFilm\\SystemeDeVisionnementDeFilm.ConsoleTestApp\\Program.cs",
+              "RelativeToolTip": "SystemeDeVisionnementDeFilm.ConsoleTestApp\\Program.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAGoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T07:05:57.589Z"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
